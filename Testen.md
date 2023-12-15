@@ -2,7 +2,7 @@ Testplan
 
 Test taken lijst:
 
-- De ontworpen navigatiebar testen op interactie.
+- De gebouwde navigatie testen op interactie en informatie.
 
 
 
