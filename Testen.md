@@ -14,7 +14,7 @@ Proeftest scenario:
 
 Test met gebruiker:
 
-Feedback gebruiker: Meer de design die je hebt gemaakt implementeren in je site
+- Feedback gebruiker: Meer de design die je hebt gemaakt implementeren in je site
 
 
 
