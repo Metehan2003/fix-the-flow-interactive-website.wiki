@@ -19,7 +19,7 @@ https://github.com/Metehan2003/fix-the-flow-interactive-website/blob/85ec8893ee3
 
 
 
-Navigatie:
+- Navigatie:
 
 ![image](https://github.com/Metehan2003/fix-the-flow-interactive-website/assets/144008559/36ec259b-4d4d-4ecc-9c93-7aa456fc951d)
 
